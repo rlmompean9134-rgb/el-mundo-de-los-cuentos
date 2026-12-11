@@ -56,18 +56,15 @@
       <div class="section-heading"><div><p class="eyebrow">TÚ ERES QUIEN CUENTA</p><h2>Crea tu cuento</h2></div></div>
       <div class="create-layout">
         <form id="createForm" class="form-card">
-          <label>¿Cómo se titulará tu cuento?<input id="newTitle" required maxlength="70" placeholder="Ej. El secreto del bosque"></label>
-          <label>¿Quién será el protagonista?<input id="heroName" required maxlength="40" placeholder="Ej. Luna, un zorro, una niña…"></label>
-          <label>¿Dónde sucede la historia?
-            <select id="place"><option>un bosque encantado</option><option>un castillo junto al mar</option><option>un planeta lejano</option><option>un pueblo de montaña</option><option>una isla misteriosa</option></select>
-          </label>
-          <label>¿Qué aventura vivirá?
-            <select id="adventure"><option>encontrará un objeto mágico</option><option>ayudará a un amigo en apuros</option><option>descubrirá un secreto sorprendente</option><option>tendrá que resolver un enigma</option><option>aprenderá el valor de la amistad</option></select>
-          </label>
-          <button class="primary-btn full" type="submit">✨ Inventar mi cuento</button>
-          <p class="hint">Este creador funciona sin conexión y construye una historia original a partir de tus ideas. No necesita registro.</p>
+          <input id="editingId" type="hidden" value="">
+          <label>Título del cuento<input id="newTitle" required maxlength="70" placeholder="Ej. El secreto del bosque"></label>
+          <label>Pequeña descripción<input id="newDesc" maxlength="140" placeholder="¿De qué trata tu historia?"></label>
+          <label>Escribe o pega aquí tu cuento<textarea id="newText" required rows="11" placeholder="Había una vez… Puedes escribir todos los párrafos que quieras."></textarea></label>
+          <label>Moraleja o mensaje (opcional)<textarea id="newMoral" rows="3" placeholder="¿Qué enseñanza deja tu cuento?"></textarea></label>
+          <div class="editor-actions"><button class="primary-btn full" id="saveStoryBtn" type="submit">💾 Guardar mi cuento</button><button class="secondary-btn full" id="cancelEditBtn" type="button" hidden>Cancelar edición</button></div>
+          <p class="hint">Tus cuentos se guardan en este dispositivo, dentro de «Mis cuentos». Puedes volver a abrirlos y modificarlos cuando quieras.</p>
         </form>
-        <aside class="create-note"><span>🪄</span><h3>Un poquito de magia</h3><p>Elige un personaje, un lugar y una aventura. La aplicación combinará tus ideas para darte un cuento que podrás editar y guardar.</p></aside>
+        <aside class="create-note"><span>🪄</span><h3>Tu cuento, tus palabras</h3><p>Escribe desde cero o pega un texto que ya tengas. También podrás corregir y ampliar tus historias guardadas. Los cuentos clásicos de la biblioteca se pueden leer, pero no se modifican.</p></aside>
       </div>
     </section>
 
@@ -88,6 +85,7 @@
           <button class="primary-btn" id="listenBtn">🔊 Escuchar cuento</button>
           <button class="secondary-btn" id="stopBtn">⏹ Detener</button>
           <button class="icon-btn" id="favoriteBtn" title="Añadir a favoritos">♡</button>
+          <button class="secondary-btn" id="editStoryBtn" hidden>✏️ Editar mi cuento</button>
         </div>
         <div class="story-text" id="readerText"></div>
         <p class="moral" id="readerMoral"></p>
