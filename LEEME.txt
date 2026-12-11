@@ -1,0 +1,23 @@
+# El Mundo de los Cuentos
+
+Aplicación web progresiva (PWA) en español, preparada para móvil y tablet.
+
+## Incluye
+- Biblioteca con cinco cuentos de ejemplo y buscador.
+- Lectura en pantalla y narración mediante la voz del navegador (si está disponible).
+- Favoritos guardados en el dispositivo.
+- Creador guiado de cuentos originales y biblioteca personal.
+- Diseño adaptable a móvil y tablet.
+- Caché para uso sin conexión después de la primera carga.
+
+## Importante
+El creador de cuentos incluido funciona sin conexión con plantillas combinadas; no es una conexión a un servicio de IA generativa. Para añadir IA real haría falta conectar un proveedor y configurar una clave/API de forma segura. La voz usa las voces españolas disponibles en el dispositivo.
+
+## Cómo probar
+Abre `index.html` en un navegador moderno para probar las funciones básicas. Para instalarla como aplicación y habilitar el funcionamiento PWA sin conexión, publícala en un alojamiento HTTPS (por ejemplo, Netlify) y abre la dirección publicada en Chrome Android. En Chrome: menú ⋮ > Añadir a pantalla de inicio / Instalar aplicación.
+
+## Archivos
+- `index.html`: estructura de la aplicación.
+- `styles.css`: diseño.
+- `app.js`: cuentos y funciones.
+- `manifest.webmanifest` y `sw.js`: instalación y caché PWA.
