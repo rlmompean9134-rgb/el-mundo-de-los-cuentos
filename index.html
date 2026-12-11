@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#6546a5"><meta name="description" content="Un mundo mágico de cuentos para leer y escuchar.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>El Mundo de los Cuentos</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="brand"><div class="logo">📖</div><div><h1>El Mundo de los Cuentos</h1><p>Un lugar donde la imaginación vuela</p></div></div><button id="installBtn" class="install hidden">Instalar</button></header>
+<main>
+<section class="hero"><div><span class="eyebrow">✨ BIENVENIDO A LA MAGIA</span><h2>¿Qué cuento<br>te apetece hoy?</h2><p>Abre un libro, descubre una aventura y deja volar tu imaginación.</p><button class="primary" data-go="library">Explorar cuentos <span>→</span></button></div><div class="hero-art" aria-label="Castillo de cuento">🏰<span>✨</span><i>☁️</i></div></section>
+<nav class="tabs" aria-label="Secciones"><button class="tab active" data-tab="home">🏠 Inicio</button><button class="tab" data-tab="library">📚 Cuentos</button><button class="tab" data-tab="create">🪄 Crear cuento</button><button class="tab" data-tab="favorites">❤️ Favoritos</button></nav>
+<section id="home" class="page active"><div class="section-head"><div><span class="eyebrow">PARA EMPEZAR</span><h2>Cuentos destacados</h2></div><button class="text-btn" data-go="library">Ver todos →</button></div><div id="featured" class="cards"></div><div class="tip">🌙 <div><b>Un momento mágico</b><p>Busca un rincón cómodo, elige un cuento y disfruta de la historia.</p></div></div></section>
+<section id="library" class="page"><div class="section-head"><div><span class="eyebrow">NUEVAS AVENTURAS</span><h2>Todos los cuentos</h2></div></div><input id="search" class="search" placeholder="🔎 Buscar un cuento…" aria-label="Buscar cuento"><div id="allStories" class="cards"></div></section>
+<section id="create" class="page"><div class="section-head"><div><span class="eyebrow">TU IMAGINACIÓN MANDA</span><h2>Crea tu propio cuento</h2></div></div><div class="panel"><label for="heroName">¿Cómo se llama el protagonista?</label><input id="heroName" placeholder="Por ejemplo, Luna"><label for="theme">¿Qué aventura vivirá?</label><select id="theme"><option value="bosque encantado">Un bosque encantado 🌳</option><option value="reino de dragones">Un reino de dragones 🐉</option><option value="viaje por las estrellas">Un viaje por las estrellas 🚀</option><option value="fondo del mar">Una aventura bajo el mar 🐠</option><option value="castillo misterioso">Un castillo misterioso 🏰</option></select><label for="mood">¿Cómo será el cuento?</label><select id="mood"><option value="divertido">Divertido</option><option value="lleno de magia">Lleno de magia</option><option value="tranquilo y dulce">Tranquilo, para antes de dormir</option><option value="de aventuras y valentía">De aventuras y valentía</option></select><button id="makeStory" class="primary wide">✨ Crear mi cuento</button><p class="small-note">El creador incluido funciona sin registrarte ni pagar. La conexión a una IA avanzada podrá añadirse más adelante.</p></div></section>
+<section id="favorites" class="page"><div class="section-head"><div><span class="eyebrow">TUS HISTORIAS PREFERIDAS</span><h2>Mis favoritos</h2></div></div><div id="favoriteStories" class="cards"></div></section>
+<section id="reader" class="page"><button class="back" id="backBtn">← Volver a los cuentos</button><article class="reader"><div id="storyCover" class="cover">📚</div><span id="storyCategory" class="eyebrow"></span><h2 id="storyTitle"></h2><p id="storyIntro" class="intro"></p><div id="storyText" class="story-text"></div><div class="reader-actions"><button id="listenBtn" class="primary">🔊 Escuchar cuento</button><button id="stopBtn" class="secondary">■ Detener</button><button id="favBtn" class="secondary">♡ Favorito</button></div><p class="small-note">La narración utiliza la voz disponible en tu dispositivo.</p></article></section>
+</main><footer>Hecho con cariño para pequeños y grandes lectores 💜</footer>
+<script src="app.js"></script>
+</body></html>
